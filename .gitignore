@@ -1,4 +1,24 @@
 # =========================
+# Only the current experiment series goes to git (Tenphey, 2026-12-11).
+# Everything at the top level is ignored except the entries un-ignored below.
+# Current series: 5x (50 = series folder, 51-54 = sets), plus common/ (shared code the series imports)
+# and the basic repository files. When the next series starts (e.g. 6x), replace 50-54 with its folders;
+# the older series then stays local only.
+# =========================
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/requirements.txt
+!/java_runtime.properties.example
+!/common/
+!/50/
+!/51/
+!/52/
+!/53/
+!/54/
+
+# =========================
 # macOS
 # =========================
 .DS_Store
@@ -76,6 +96,13 @@ dist/
 logs/
 *.log
 java_runtime.properties
+
+# =========================
+# Archived scripts (local only)
+# =========================
+_archive/
+# Old experiments moved out on 2026-12-11, to be copied to an external disk (local only)
+待转移/
 
 
 
